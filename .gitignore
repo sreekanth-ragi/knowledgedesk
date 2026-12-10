@@ -2,3 +2,5 @@ _to_delete/*
 .DS_Store
 bin/*
 .env
+LEARNING.md
+docs/*
