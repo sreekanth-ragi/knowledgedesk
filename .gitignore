@@ -3,4 +3,5 @@ _to_delete/*
 bin/*
 .env
 LEARNING.md
+NOTES.MD
 docs/*
