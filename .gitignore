@@ -1,11 +1,8 @@
 _to_delete/*
 .DS_Store
 bin/*
-<<<<<<< HEAD
-.env
 LEARNING.md
 NOTES.MD
+MENTOR.MD
 docs/*
-=======
 .env
->>>>>>> parent of 9652a79 (Format commit structure)
