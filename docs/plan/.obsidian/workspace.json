@@ -11,10 +11,21 @@
             "id": "337f7fc8ea2012ec",
             "type": "leaf",
             "state": {
+<<<<<<< HEAD
               "type": "empty",
               "state": {},
               "icon": "lucide-file",
               "title": "New tab"
+=======
+              "type": "markdown",
+              "state": {
+                "file": "week-1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "week-1"
+>>>>>>> parent of ebe5f69 (Delete docs/plan directory)
             }
           }
         ],
@@ -187,6 +198,7 @@
   },
   "active": "337f7fc8ea2012ec",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "week-8.md",
     "week-7.md",
     "week-6.md",
@@ -197,6 +209,11 @@
     "week-1.md",
     "README.md",
     "Cheatsheet.md",
+=======
+    "Cheatsheet.md",
+    "week-1.md",
+    "README.md",
+>>>>>>> parent of ebe5f69 (Delete docs/plan directory)
     "file:/Users/sreekanth.ragi/Documents/Workspace/repos/knowledgedesk/docs/MENTOR.md",
     "Untitled.md",
     "file:/Users/sreekanth.ragi/Documents/Learning.md"
